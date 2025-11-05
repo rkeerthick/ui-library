@@ -1,0 +1,5 @@
+{
+  "buildCommand": "cd packages/core && npm install && npm run build && cd ../docs && npm install && npm run build",
+  "outputDirectory": "packages/docs/dist",
+  "installCommand": "npm install --prefix packages/core && npm install --prefix packages/docs"
+}
